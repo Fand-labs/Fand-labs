@@ -26,6 +26,18 @@ Utilitário gratuito e open source de cópia e movimentação de arquivos para W
 
 [Site](https://fand-labs.github.io/VeloCopy/pt-BR/) · [Baixar](https://github.com/Fand-labs/VeloCopy/releases/latest) · [Código](https://github.com/Fand-labs/VeloCopy) · C# / .NET 10 / WinForms · v0.2.0
 
+### [PowerControl](https://github.com/Fand-labs/PowerControl) — utilitário de bandeja para modos de energia da CPU
+
+Utilitário gratuito e open source para Windows que alterna entre os modos de energia mínimo e máximo desempenho da CPU pela bandeja do sistema e restaura o plano de energia original ao sair.
+
+[Baixar](https://github.com/Fand-labs/PowerControl/releases/latest) · [Código](https://github.com/Fand-labs/PowerControl) · C / Win32 · v1.0.0
+
+### [NetSpeedMonitor](https://github.com/Fand-labs/NetSpeedMonitor) — overlay e monitor de velocidade de rede para Windows
+
+Utilitário gratuito e open source para Windows que mostra a velocidade de rede em tempo real em um overlay e na bandeja do sistema, com opção de iniciar junto com o Windows.
+
+[Baixar](https://github.com/Fand-labs/NetSpeedMonitor/releases/latest) · [Código](https://github.com/Fand-labs/NetSpeedMonitor) · C++ / Win32 · v1.0.0
+
 ## Como trabalhamos
 
 - **Independente**: sem empresa por trás do laboratório; as ferramentas são escolhidas por mérito técnico.

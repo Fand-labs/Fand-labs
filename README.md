@@ -26,6 +26,18 @@ Free, open-source file copy and move utility for Windows 10/11: direct I/O witho
 
 [Website](https://fand-labs.github.io/VeloCopy/) · [Download](https://github.com/Fand-labs/VeloCopy/releases/latest) · [Source](https://github.com/Fand-labs/VeloCopy) · C# / .NET 10 / WinForms · v0.2.0
 
+### [PowerControl](https://github.com/Fand-labs/PowerControl) — Windows tray utility for CPU power modes
+
+Free, open-source Windows tray utility to switch between minimum power and maximum performance CPU modes, and to restore the original power plan on exit.
+
+[Download](https://github.com/Fand-labs/PowerControl/releases/latest) · [Source](https://github.com/Fand-labs/PowerControl) · C / Win32 · v1.0.0
+
+### [NetSpeedMonitor](https://github.com/Fand-labs/NetSpeedMonitor) — Windows network speed overlay and tray monitor
+
+Free, open-source Windows utility that shows real-time network speed in an overlay and in the system tray, with an option to start with Windows.
+
+[Download](https://github.com/Fand-labs/NetSpeedMonitor/releases/latest) · [Source](https://github.com/Fand-labs/NetSpeedMonitor) · C++ / Win32 · v1.0.0
+
 ## How we work
 
 - **Independent**: no company behind the lab; tools are chosen on technical merit.

@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="assets/icon.svg" width="96" height="96" alt="Fand-labs icon">
+</p>
+
 # Fand-labs
 
 **English** · [Português (Brasil)](README.pt-BR.md)
